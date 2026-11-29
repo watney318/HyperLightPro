@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HyperLight Pro</string>
+    <string name="xposed_description">Disable redundant UI blurs, soft-glass shaders, heavy animations in HyperLight and replace floating secondary popups with system native dialogs</string>
+
+    <string name="status_active">Module Active</string>
+    <string name="status_inactive">Module Inactive</string>
+    <string name="status_inactive_hint">Enable this module in LSPosed, select ONLY HyperLight in scope, then force-stop and reopen HyperLight</string>
+    <string name="status_target_installed">HyperLight v%s</string>
+    <string name="status_target_missing">HyperLight Not Installed</string>
+    <string name="status_enabled_count">Enabled %1$d / %2$d</string>
+    <string name="status_prefs_unreadable">Shared preferences not readable yet. Enable module in LSPosed and reopen this page.</string>
+    <string name="action_refresh">Refresh</string>
+
+    <string name="section_quick_actions">Quick Actions</string>
+    <string name="action_open_hyperlight_info">Open HyperLight App Info</string>
+    <string name="action_open_hyperlight_info_summary">Force-stop and restart HyperLight so all switches take effect immediately</string>
+    <string name="action_hyperlight_not_found">HyperLight package not found</string>
+    <string name="action_enable_all">Enable All (Max Performance)</string>
+    <string name="action_enable_all_summary">Enable all 21 toggles including blurs, native dialog replacement, and motion cuts</string>
+    <string name="action_preset_essential">Blurs &amp; Dialogs Only (Keep Subtle Motion)</string>
+    <string name="action_preset_essential_summary">Enable groups A/B/C and F1 preview guard while keeping D/E button &amp; scroll animations</string>
+    <string name="action_disable_all">Disable All (Stock HyperLight UI)</string>
+    <string name="action_disable_all_summary">Turn off every optimization toggle to inspect original HyperLight behavior</string>
+
+    <string name="toast_all_enabled">Enabled all 21 toggles</string>
+    <string name="toast_preset_essential">Applied Blurs &amp; Dialogs preset</string>
+    <string name="toast_all_disabled">Disabled all toggles</string>
+    <string name="toast_status_refreshed">Status refreshed</string>
+
+    <string name="group_blur">A. Global Blur &amp; Material</string>
+    <string name="group_transition">B. Page Transitions &amp; Predictive Back</string>
+    <string name="group_dialog">C. Dialog Style &amp; Animation</string>
+    <string name="group_button">D. Buttons &amp; Controls Motion</string>
+    <string name="group_scroll">E. Scroll &amp; Layout Effects</string>
+    <string name="group_preview">F. Preview Guard</string>
+
+    <string name="feature_a1_title">[A1] Disable Global RenderEffect Blur</string>
+    <string name="feature_a1_summary">Nullify RenderNode/View RenderEffects and RenderScript blur passes across HyperLight UI</string>
+
+    <string name="feature_a2_title">[A2] Disable 42-Param Soft Glass Shader</string>
+    <string name="feature_a2_summary">Skip RuntimeShader refraction and trigger built-in solid rounded-rect fallback</string>
+
+    <string name="feature_a3_title">[A3] Disable TopBar Haze Progressive Blur</string>
+    <string name="feature_a3_summary">Disable real-time Haze backdrop blur and RenderScript fallback behind top bars</string>
+
+    <string name="feature_b1_title">[B1] Disable Subpage Background 20dp Blur</string>
+    <string name="feature_b1_summary">Prevent blurring the underlying screen during subpage transitions and back gestures</string>
+
+    <string name="feature_b2_title">[B2] Disable Subpage Shrink &amp; Shift</string>
+    <string name="feature_b2_summary">Keep the underlying screen at 1.0x scale with zero horizontal parallax shift</string>
+
+    <string name="feature_b3_title">[B3] Disable Subpage Black Scrim</string>
+    <string name="feature_b3_summary">Skip drawing the 50% dim scrim over the background page during navigation</string>
+
+    <string name="feature_b4_title">[B4] Disable Predictive Back &amp; Corner Clip</string>
+    <string name="feature_b4_summary">Force predictive_back_enabled to false and skip animated rounded corner clipping</string>
+
+    <string name="feature_c1_title">[C1] Replace Floating Glass Popups with Native Dialogs</string>
+    <string name="feature_c1_summary">Show system AlertDialog for menus/spinners and remove the 16dp anchor blur</string>
+
+    <string name="feature_c2_title">[C2] Disable Modal Dialog Blur &amp; Scale</string>
+    <string name="feature_c2_summary">Remove 25px backdrop blur and shrink animation on custom modal dialogs</string>
+
+    <string name="feature_d1_title">[D1] Disable Button Press-Drag &amp; Stretch</string>
+    <string name="feature_d1_summary">Stop elastic drag offset, squash/stretch, and drag blur on bars and glass buttons</string>
+
+    <string name="feature_d2_title">[D2] Disable Neighbor Repulsion Ripple</string>
+    <string name="feature_d2_summary">Remove push-away displacement applied to adjacent buttons while pressing</string>
+
+    <string name="feature_d3_title">[D3] Disable Press Scale &amp; Touch Glow</string>
+    <string name="feature_d3_summary">Disable 0.94x press downscale, tilt feedback, and radial highlight glow</string>
+
+    <string name="feature_d4_title">[D4] Disable Switch Slide Blur &amp; Jitter</string>
+    <string name="feature_d4_summary">Keep switch toggles crisp without directional blur, fade, or Y jitter</string>
+
+    <string name="feature_d5_title">[D5] Disable Tab Indicator Jelly Morph</string>
+    <string name="feature_d5_summary">Lock segmented tab indicator scale to 1.0x instead of stretching during moves</string>
+
+    <string name="feature_d6_title">[D6] Disable Counter &amp; Text Roll Blur</string>
+    <string name="feature_d6_summary">Remove 6dp directional blur applied when rolling numbers or labels update</string>
+
+    <string name="feature_e1_title">[E1] Disable Home Card Stack &amp; Blur</string>
+    <string name="feature_e1_summary">Disable bottom stack scaling and 32px Gaussian blur on Home list cards</string>
+
+    <string name="feature_e2_title">[E2] Disable About Dev Cards Stack &amp; 18dp Blur</string>
+    <string name="feature_e2_summary">Remove drag blur on developer cards and 18dp background blur when expanded</string>
+
+    <string name="feature_e3_title">[E3] Disable Home SearchBar Blur &amp; Shrink</string>
+    <string name="feature_e3_summary">Hide the search bar cleanly on scroll without 12dp blur or 0.8x shrinking</string>
+
+    <string name="feature_e4_title">[E4] Disable Large Title Overscroll Zoom &amp; Blur</string>
+    <string name="feature_e4_summary">Lock large title overscroll scale at 1.0x and remove collapsing text blur</string>
+
+    <string name="feature_e5_title">[E5] Disable List Elastic OverScroll</string>
+    <string name="feature_e5_summary">Bypass elastic over-scroll stretch modifier on scrollable lists</string>
+
+    <string name="feature_f1_title">[F1] Exempt Parameter Preview Cards</string>
+    <string name="feature_f1_summary">Keep preview cards working inside glass/notification tuning screens</string>
+
+    <string name="footer_hint">Note: Most switches reload automatically when returning to HyperLight. Force-stop and restart HyperLight after changing startup options (such as B4 or turning off F1). Scope is strictly limited to com.kiminonawa.HyperLight.</string>
+</resources>

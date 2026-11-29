@@ -1,0 +1,13 @@
+# Android / Gradle / IDE
+.gradle/
+build/
+app/build/
+local.properties
+keystore.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+captures/
+.cxx/
+.kotlin/

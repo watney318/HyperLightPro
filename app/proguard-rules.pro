@@ -1,0 +1,5 @@
+-keep class com.hyperlight.pro.hook.MainHook { *; }
+-keep class com.hyperlight.pro.hook.** { *; }
+-keep class com.hyperlight.pro.prefs.ModuleStatus { *; }
+-dontwarn de.robv.android.xposed.**
+-keep class de.robv.android.xposed.** { *; }

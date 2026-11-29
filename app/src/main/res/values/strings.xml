@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HyperLight Pro</string>
+    <string name="xposed_description">禁用 HyperLight 界面模糊、软玻璃材质与冗余动效，并将悬浮二级弹窗替换为系统原生样式</string>
+
+    <string name="status_active">模块已激活</string>
+    <string name="status_inactive">模块未激活</string>
+    <string name="status_inactive_hint">请在 LSPosed 中启用模块并仅勾选 HyperLight，随后强停重启 HyperLight</string>
+    <string name="status_target_installed">HyperLight v%s</string>
+    <string name="status_target_missing">未安装 HyperLight</string>
+    <string name="status_enabled_count">已开启 %1$d / %2$d 项</string>
+    <string name="status_prefs_unreadable">共享配置尚未就绪，请在 LSPosed 启用模块后重新打开本页</string>
+    <string name="action_refresh">刷新状态</string>
+
+    <string name="section_quick_actions">快捷操作</string>
+    <string name="action_open_hyperlight_info">打开 HyperLight 应用信息</string>
+    <string name="action_open_hyperlight_info_summary">进入应用详情后可“强行停止”并重启 HyperLight 使其立刻应用配置</string>
+    <string name="action_hyperlight_not_found">未检测到 HyperLight，无法打开应用详情</string>
+    <string name="action_enable_all">全部开启（极致流畅 · 推荐）</string>
+    <string name="action_enable_all_summary">开启全部 21 项开关，彻底关闭模糊、软玻璃、弹出动效与多余回弹</string>
+    <string name="action_preset_essential">仅禁用模糊与弹窗（保留轻微交互动效）</string>
+    <string name="action_preset_essential_summary">仅开启 A/B/C 类与 F1 预览保护，保留按钮拖动/波纹与列表滚动回弹</string>
+    <string name="action_disable_all">全部关闭（恢复 HyperLight 原版）</string>
+    <string name="action_disable_all_summary">临时停用所有优化项，观察 HyperLight 原始 UI 表现</string>
+
+    <string name="toast_all_enabled">已开启全部 21 项优化开关</string>
+    <string name="toast_preset_essential">已切换为「仅禁用模糊与弹窗」方案</string>
+    <string name="toast_all_disabled">已关闭全部优化开关</string>
+    <string name="toast_status_refreshed">模块状态已刷新</string>
+
+    <string name="group_blur">A. 全局模糊与材质</string>
+    <string name="group_transition">B. 页面切换与返回手势</string>
+    <string name="group_dialog">C. 弹窗样式与动效</string>
+    <string name="group_button">D. 按钮与控件交互动效</string>
+    <string name="group_scroll">E. 页面滚动与布局动效</string>
+    <string name="group_preview">F. 调参预览保护</string>
+
+    <string name="feature_a1_title">[A1] 禁用全应用 RenderEffect 模糊总闸</string>
+    <string name="feature_a1_summary">拦截 RenderNode / View 的 RenderEffect 及旧版 RenderScript 模糊，直接消除所有实时高斯模糊</string>
+
+    <string name="feature_a2_title">[A2] 禁用按键与栏位 42 参数柔光玻璃材质</string>
+    <string name="feature_a2_summary">跳过 RuntimeShader 折射与玻璃边光着色，触发官方内置纯色圆角回退并在关闭 F1 时停用背景截帧</string>
+
+    <string name="feature_a3_title">[A3] 禁用顶栏 Haze 实时渐变毛玻璃</string>
+    <string name="feature_a3_summary">关闭顶栏列表滚动穿透模糊节点与 RenderScript 渐进毛玻璃渲染</string>
+
+    <string name="feature_b1_title">[B1] 禁用进出二级页底层背景模糊</string>
+    <string name="feature_b1_summary">进入/退出二级界面及返回手势滑动期间，底层主页不再施加最高 20dp 高斯模糊</string>
+
+    <string name="feature_b2_title">[B2] 禁用进出二级页底层缩小与左移</string>
+    <string name="feature_b2_summary">转场与侧滑返回时锁定底层页面比例与横向位移，保持 1.0x 原位不动</string>
+
+    <string name="feature_b3_title">[B3] 禁用进出二级页底层黑色遮罩</string>
+    <string name="feature_b3_summary">跳过二级界面滑入滑出时覆盖在底层页面上的半透明黑幕</string>
+
+    <string name="feature_b4_title">[B4] 禁用预见性返回手势与动态圆角裁剪</string>
+    <string name="feature_b4_summary">强制返回 false 屏蔽预测性返回缩放位移，并关闭侧滑期间页面动态圆角裁剪（重进页面/重启生效）</string>
+
+    <string name="feature_c1_title">[C1] 悬浮液态玻璃弹窗替换为系统原生弹窗</string>
+    <string name="feature_c1_summary">拦截悬浮菜单、下拉选择器与选项弹窗，直接弹出系统原生 AlertDialog 并关闭按钮 16dp 淡出模糊</string>
+
+    <string name="feature_c2_title">[C2] 禁用模态弹窗背景模糊与缩放动效</string>
+    <string name="feature_c2_summary">移除 MiuiX 滑块/取色器等自定义模态弹窗打开时的底层 25px 模糊与 0.9x/0.8x 缩放</string>
+
+    <string name="feature_d1_title">[D1] 禁用按钮按住拖动与橡皮筋挤压</string>
+    <string name="feature_d1_summary">停用顶栏键位、玻璃标签（基础参数/混色/高级）、底部导航栏与搜索栏的按住拖动位移、拉伸和拖动模糊</string>
+
+    <string name="feature_d2_title">[D2] 禁用按压按钮时邻近按钮排斥波纹</string>
+    <string name="feature_d2_summary">清除顶栏、分段标签及底栏中相邻按键的同步推开偏移波纹</string>
+
+    <string name="feature_d3_title">[D3] 禁用按钮按下缩放与触摸光晕</string>
+    <string name="feature_d3_summary">取消按下瞬间 0.94x 缩放、倾斜反馈与内部白色径向光晕绘制</string>
+
+    <string name="feature_d4_title">[D4] 禁用开关（Switch）滑动模糊与抖动</string>
+    <string name="feature_d4_summary">消除开关切换时滑块产生的方向性运动模糊、透淡及纵向位移</string>
+
+    <string name="feature_d5_title">[D5] 禁用分段标签选中块果冻形变</string>
+    <string name="feature_d5_summary">使分段标签（如“基础参数 / 混色 / 高级”）的指示滑块按 1.0x 原比例平滑切换，不再伸缩形变</string>
+
+    <string name="feature_d6_title">[D6] 禁用数字与文本滚动跳变模糊</string>
+    <string name="feature_d6_summary">停用计数/参数文字交替滚动时附加的 6dp 运动模糊</string>
+
+    <string name="feature_e1_title">[E1] 禁用主界面卡片底部堆叠缩放与模糊</string>
+    <string name="feature_e1_summary">移除主页列表滚至底部时卡片的梯形缩进、堆叠位移与 32px 高斯模糊</string>
+
+    <string name="feature_e2_title">[E2] 禁用关于页开发者区堆叠与展开模糊</string>
+    <string name="feature_e2_summary">关闭开发者团队 3 卡片的拖动模糊以及展开全屏卡片时底层施加的 18dp 模糊</string>
+
+    <string name="feature_e3_title">[E3] 禁用主页搜索栏上滑模糊与缩小</string>
+    <string name="feature_e3_summary">上滑收起主页搜索栏时仅保留常规位移动画，移除 12dp 模糊与 0.8x 缩小淡出</string>
+
+    <string name="feature_e4_title">[E4] 禁用菜单大标题下拉放大与折叠模糊</string>
+    <string name="feature_e4_summary">锁定主页/设置等大标题下拉过滚时的缩放为 1.0x（禁用 1.16x 放大回弹），并去除折叠字模糊</string>
+
+    <string name="feature_e5_title">[E5] 禁用列表整体橡皮筋过滚回弹</string>
+    <string name="feature_e5_summary">跳过自定义 OverScroll 弹性形变修饰，滑动到顶/底部立即干脆停住</string>
+
+    <string name="feature_f1_title">[F1] 调参页效果预览区豁免（推荐保持开启）</string>
+    <string name="feature_f1_summary">调节柔光玻璃参数或通知样式预览时，仅放行预览卡片自身的材质与动画渲染</string>
+
+    <string name="footer_hint">提示：切换开关后返回 HyperLight（触发 onResume）会自动重载大部分配置；B4 预见性返回开关及“关闭 F1 时彻底停用截帧循环”等启动期行为，强停重启 HyperLight 后可完整生效。本模块作用域仅含 com.kiminonawa.HyperLight，不会影响系统桌面与状态栏。</string>
+</resources>
